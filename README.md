@@ -15,6 +15,12 @@ I'm passionate about exploring data, discovering insights, and creating meaningf
 
 ## 🚀 Featured Projects
 
+### 📊 Superstore Sales Performance Dashboard
+- **Tool:** Tableau
+- Built an interactive dashboard using the Sample Superstore dataset.
+- Includes Total Sales, Total Profit, Total Orders and interactive Region and Category filters.
+- [View Project](https://github.com/Sudu7781/Superstore-Sales-Dashboard)
+
 ### 📊 SQL Data Analysis
 [View Project](https://github.com/Sudu7781/sql-data-analysis)
 
