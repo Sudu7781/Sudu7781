@@ -55,4 +55,4 @@ Python projects completed during my CodSoft internship.
 
 ---
 
-⭐ *Learning, building, and growing one project at a time.*
+
