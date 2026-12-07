@@ -12,6 +12,7 @@ I'm passionate about exploring data, discovering insights, and creating meaningf
 - Power BI
 - Python
 - Data Visualization
+- Tableau
 
 ## 🚀 Featured Projects
 ### 📊 Superstore Sales Performance Dashboard
